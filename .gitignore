@@ -1,0 +1,11 @@
+# Material de referencia (PDF con copyright, no se sube)
+*.pdf
+*.PDF
+Imperium Maledictum - Caja de inicio/
+
+# Copias de seguridad
+*.bak
+
+# Herramientas locales y páginas renderizadas de los PDF (no se suben)
+tools/
+_render/

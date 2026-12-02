@@ -40,7 +40,7 @@ impmal-starter-set-es/
 |-----------|--------|
 | Actores | 🔴 Pendiente |
 | Objetos | 🔴 Pendiente |
-| Diarios | 🔴 Pendiente |
+| Diarios | 🟡 En curso (¡Lee esto primero! y Hojas de personaje terminados) |
 | Tablas | 🔴 Pendiente |
 | Escenas | 🔴 Pendiente |
 

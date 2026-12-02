@@ -100,7 +100,7 @@ Términos fijados a partir de la edición oficial en castellano de la *Caja de i
 | Days of Blinding / Great Rift | Días de la Ceguera / Gran Fisura |
 | Sector Lord | Señor del Sector |
 | High Lords of Terra | Altos Señores de Terra |
-| Imperial Navy | Navis Imperialis |
+| Imperial Navy | Armada Imperial (Navis Imperialis en nombres propios, p. ej. «Hombre de armas de la Navis Imperialis») |
 | Warp / Empyrean | Disformidad / Empíreo |
 | shrine world / forge world / hive world / agri-world / feudal world | mundo santuario / mundo forja / mundo colmena / mundo agrícola / mundo feudal |
 | hab-block | bloque de habitáculos |

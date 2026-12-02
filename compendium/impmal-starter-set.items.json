@@ -1,147 +1,147 @@
 {
-  "label": "Items (Starter Set)",
+  "label": "Objetos (Caja de inicio)",
   "folders": {
-    "Equipment": "Equipment",
-    "Augmetics": "Augmetics",
-    "Protection": "Protection",
-    "Adventure": "Adventure",
-    "Weapons": "Weapons"
+    "Equipment": "Equipo",
+    "Augmetics": "Augméticos",
+    "Protection": "Protección",
+    "Adventure": "Aventura",
+    "Weapons": "Armas"
   },
   "entries": {
     "Frag Grenade": {
-      "name": "Frag Grenade"
+      "name": "Granada frag"
     },
     "Rebreather": {
-      "name": "Rebreather"
+      "name": "Respirador"
     },
     "Glow-Globe/Stablight": {
-      "name": "Glow-Globe/Stablight"
+      "name": "Globo luminoso/Linterna"
     },
     "Armourer’s Hot-Shot Lasgun": {
-      "name": "Armourer’s Hot-Shot Lasgun"
+      "name": "Rifle láser de alta potencia del Armero"
     },
     "Stub Pistol": {
-      "name": "Stub Pistol"
+      "name": "Pistola de balas"
     },
     "Lasgun": {
-      "name": "Lasgun"
+      "name": "Rifle láser"
     },
     "Autopistol": {
-      "name": "Autopistol"
+      "name": "Pistola automática"
     },
     "Chrono": {
-      "name": "Chrono"
+      "name": "Cronómetro"
     },
     "Shock Maul": {
-      "name": "Shock Maul"
+      "name": "Porra de choque"
     },
     "Augmetic Nose": {
-      "name": "Augmetic Nose"
+      "name": "Nariz augmética"
     },
     "Flak Gauntlets": {
-      "name": "Flak Gauntlets"
+      "name": "Guanteletes flak"
     },
     "Blasting Charge": {
-      "name": "Blasting Charge"
+      "name": "Carga de demolición"
     },
     "Augmetic Eye": {
-      "name": "Augmetic Eye"
+      "name": "Ojo augmético"
     },
     "Fire Bomb": {
-      "name": "Fire Bomb"
+      "name": "Bomba incendiaria"
     },
     "Lascutter": {
-      "name": "Lascutter"
+      "name": "Cortador láser"
     },
     "Genestealer Mutation": {
-      "name": "Genestealer Mutation"
+      "name": "Mutación Genestealer"
     },
     "Brass Knuckles": {
-      "name": "Brass Knuckles"
+      "name": "Puño americano"
     },
     "Heavy Leathers": {
-      "name": "Heavy Leathers"
+      "name": "Cueros pesados"
     },
     "Shotgun (Pump Action)": {
-      "name": "Shotgun (Pump Action)"
+      "name": "Escopeta (de corredera)"
     },
     "Filtration Plugs": {
-      "name": "Filtration Plugs"
+      "name": "Filtros nasales"
     },
     "Augmetic Leg": {
-      "name": "Augmetic Leg"
+      "name": "Pierna augmética"
     },
     "Flak Helmet": {
-      "name": "Flak Helmet"
+      "name": "Casco flak"
     },
     "Armourer’s Webber": {
-      "name": "Armourer’s Webber"
+      "name": "Lanzarredes del Armero"
     },
     "Stummer": {
-      "name": "Stummer"
+      "name": "Silenciador"
     },
     "Respirator/Gas Mask": {
-      "name": "Respirator/Gas Mask"
+      "name": "Respirador/Máscara antigás"
     },
     "Sword": {
-      "name": "Sword"
+      "name": "Espada"
     },
     "Flamer": {
-      "name": "Flamer"
+      "name": "Lanzallamas"
     },
     "Augmetic Ear": {
-      "name": "Augmetic Ear"
+      "name": "Oído augmético"
     },
     "Flak Vest": {
-      "name": "Flak Vest"
+      "name": "Chaleco flak"
     },
     "Flak Jacket": {
-      "name": "Flak Jacket"
+      "name": "Chaqueta flak"
     },
     "Grapnel Launcher": {
-      "name": "Grapnel Launcher"
+      "name": "Lanzagarfios"
     },
     "Flak Boots": {
-      "name": "Flak Boots"
+      "name": "Botas flak"
     },
     "Laspistol": {
-      "name": "Laspistol"
+      "name": "Pistola láser"
     },
     "Armourer’s Plasma Gun": {
-      "name": "Armourer’s Plasma Gun"
+      "name": "Rifle de plasma del Armero"
     },
     "Smoke Grenade": {
-      "name": "Smoke Grenade"
+      "name": "Granada de humo"
     },
     "Autogun": {
-      "name": "Autogun"
+      "name": "Rifle automático"
     },
     "Webber": {
-      "name": "Webber"
+      "name": "Lanzarredes"
     },
     "Holy Icon": {
-      "name": "Holy Icon"
+      "name": "Icono sagrado"
     },
     "Knife": {
-      "name": "Knife"
+      "name": "Cuchillo"
     },
     "Chirurgeon's Kit (5 uses)": {
-      "name": "Chirurgeon's Kit (5 uses)"
+      "name": "Material de cirujano (5 usos)"
     },
     "Pict Recorder": {
-      "name": "Pict Recorder"
+      "name": "Grabaimágenes"
     },
     "Chainsword": {
-      "name": "Chainsword"
+      "name": "Espada sierra"
     },
     "Stub Revolver": {
-      "name": "Stub Revolver"
+      "name": "Revólver de balas"
     },
     "Armourer’s Flamer": {
-      "name": "Armourer’s Flamer"
+      "name": "Lanzallamas del Armero"
     },
     "Augmetic Arm": {
-      "name": "Augmetic Arm"
+      "name": "Brazo augmético"
     }
   }
 }

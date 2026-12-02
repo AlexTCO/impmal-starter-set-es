@@ -38,11 +38,15 @@ impmal-starter-set-es/
 
 | Compendio | Estado |
 |-----------|--------|
-| Actores | 🔴 Pendiente |
-| Objetos | 🔴 Pendiente |
-| Diarios | 🟡 En curso (¡Lee esto primero! y Hojas de personaje terminados) |
-| Tablas | 🔴 Pendiente |
-| Escenas | 🔴 Pendiente |
+| Actores | 🟢 Nombres de actores, carpetas y objetos incluidos traducidos (las descripciones de los objetos siguen en inglés) |
+| Objetos | 🟢 Nombres y carpetas traducidos (el archivo de Babele no incluye descripciones) |
+| Diarios | 🟢 Terminados: ¡Lee esto primero!, Hojas de personaje, El Serafín Ardiente, Hojas de referencia, Rokarth: guía de la colmena y Cuadernillo del director de juego |
+| Tablas | 🟢 Terminadas (79 de 79). Encuentros, Pifias y Mutaciones con el texto oficial; el resto, traducción propia (el cuadernillo del DJ no viene en la caja en español) |
+| Escenas | 🟢 Terminadas (nombres y notas del mapa) |
+
+La terminología sigue la edición oficial en castellano de la *Caja de inicio*.
+
+Los enlaces internos a apartados de los diarios (`@UUID[...#ancla]`) apuntan a los encabezados traducidos, así que saltan a la sección correcta.
 
 ## Cómo contribuir
 

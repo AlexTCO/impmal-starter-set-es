@@ -1,23 +1,23 @@
 {
-  "label": "Escenas (Starter Set)",
+  "label": "Escenas (Caja de inicio)",
   "folders": {},
   "entries": {
     "The Upper-Hive": {
       "name": "La colmena superior",
       "notes": {
-        "Generatorum": "Generatorum",
+        "Generatorum": "Generatorium",
         "Maglev Nexus": "Nexo de levitación magnética",
         "Administratum Censorium": "Censorium del Administratum",
-        "Aparthotel Rokarth Medicae Facility": "Apartotel e instalaciones Medicae de Rokarth",
-        "Basilica Administratum": "Basilica del Administratum",
-        "Cathedrum of Enduring Purpose": "Cathedrum del proposito perdurable",
-        "Fortress Sublime": "Comisaría fortaleza Majoris",
-        "Habsprawl XI": "Habsprawl XI",
-        "Sanctum of Enduring Purpose": "Sanctum del Proposito perdurable",
-        "The Adamantine Arch": "The Adamantine Arch",
-        "The Hanging Veil": "The Hanging Veil",
-        "Void Buttress": "El contrafuerte de Vacío",
-        "The Copper Cathedrum": "The Copper Cathedrum"
+        "Aparthotel Rokarth Medicae Facility": "Apartotel e instalaciones medicae de Rokarth",
+        "Basilica Administratum": "Basílica del Administratum",
+        "Cathedrum of Enduring Purpose": "Cathedrum del Propósito Perdurable",
+        "Fortress Sublime": "Comisaría Fortaleza Majoris",
+        "Habsprawl XI": "Extensión XI",
+        "Sanctum of Enduring Purpose": "Sanctum del Propósito Perdurable",
+        "The Adamantine Arch": "El Arco Adamantino",
+        "The Hanging Veil": "El Velo Colgante",
+        "Void Buttress": "Contrafuerte de Vacío",
+        "The Copper Cathedrum": "El Cathedrum de Cobre"
       }
     },
     "The Bowels": {
@@ -25,16 +25,16 @@
       "notes": {
         "Generatorium": "Generatorium",
         "Maglev Nexus": "Nexo de levitación magnética",
-        "Sumphaven": "Sumphaven",
-        "The Lean-To": "El cobertizo",
-        "The Pit": "El foso",
-        "The Stilt-fleet": "La flota zancuda",
-        "The Unsea": "El mar inferior",
-        "Thermal Warning": "Alerta térmica",
+        "Sumphaven": "Puerto Cuneta",
+        "The Lean-To": "El Cobertizo",
+        "The Pit": "El Foso",
+        "The Stilt-fleet": "La Flota Zancuda",
+        "The Unsea": "El Mar Inferior",
+        "Thermal Warning": "Alerta Térmica",
         "Convexum Fungi & Stagnum": "Convexum Fungi y Stagnum",
-        "Cutter Parts": "Piezas cortadas",
-        "House Castyx Outpost": "House Castyx Outpost",
-        "Burning Hands Outpost": "Burning Hands Outpost"
+        "Cutter Parts": "Piezas Cortadas",
+        "House Castyx Outpost": "Puesto avanzado de la Casa Castyx",
+        "Burning Hands Outpost": "Puesto avanzado de las Manos Ardientes"
       }
     },
     "Rokarth": {
@@ -43,35 +43,35 @@
     "The Lower-Hive": {
       "name": "La colmena inferior",
       "notes": {
-        "Generatorum": "Generatorum",
+        "Generatorum": "Generatorium",
         "Maglev Nexus": "Nexo de levitación magnética",
         "Medicae Facility Aselepiades": "Instalaciones del Medicae Aselepiades",
         "Basilicanum": "Basilicanum",
-        "Cathedrum of Cleansing Light": "Cathedrum de su luz purificadora",
-        "Cathedrum of Obligatory Modesty": "Cathedrum of Obligatory Modesty",
-        "Cathedrum of the Emperor's Purity": "Cathedrum del pudor imperativo",
-        "Cathedrum of Rationed Beneficence": "Cathedrum de la beneficiencia racionada",
-        "Datamil District": "Barrio procesadatos",
-        "Eskandarian Etchings": "Eskandarian Etchings",
-        "Habsprawl 4": "Habsprawl 4",
-        "Detention Centre Lomaris-77": "Centro de detención Lomaris-77",
-        "Reconstitutory & Slug Exchange": "Centro reconstituyente y mercado de munición",
-        "Rustless Blade": "La cuchilla inoxidable"
+        "Cathedrum of Cleansing Light": "Cathedrum de Su Luz Purificadora",
+        "Cathedrum of Obligatory Modesty": "Cathedrum del Pudor Imperativo",
+        "Cathedrum of the Emperor's Purity": "Cathedrum de la Pureza del Emperador",
+        "Cathedrum of Rationed Beneficence": "Cathedrum de la Beneficencia Racionada",
+        "Datamil District": "Barrio Procesadatos",
+        "Eskandarian Etchings": "Grabados Eskandarianos",
+        "Habsprawl 4": "Extensión IV",
+        "Detention Centre Lomaris-77": "Centro de Detención Lomaris-77",
+        "Reconstitutory & Slug Exchange": "Centro Reconstituyente y Mercado de Munición",
+        "Rustless Blade": "La Cuchilla Inoxidable"
       }
     },
     "The Spire": {
       "name": "La cúspide",
       "notes": {
         "Maglev Nexus": "Nexo de levitación magnética",
-        "Generatorum": "Generatorum",
+        "Generatorum": "Generatorium",
         "House Castyx": "Palacio Castyx",
-        "House Nethecaré": "La colmena de bronce",
-        "House Taj": "La casa de campo",
-        "House Vylathi": "La hacienda Vylathi",
+        "House Nethecaré": "La Colmena de Bronce",
+        "House Taj": "La Casa de Campo",
+        "House Vylathi": "La Hacienda Vylathi",
         "Forge-Fane Incalcos-6": "Forjamarchita Incalcos-6",
-        "Mirah's Curatives": "Mirah's Curatives",
-        "The Baronet's Web": "The Baronet's Web",
-        "Vollian Astropathic Relay The Crystalline Reflectory": "El refrector Cristalino",
+        "Mirah's Curatives": "Remedios de Mirah",
+        "The Baronet's Web": "La Red del Baronet",
+        "Vollian Astropathic Relay The Crystalline Reflectory": "El Reflector Cristalino",
         "The Resounding Cathedrum": "El Cathedrum Resonante"
       }
     }

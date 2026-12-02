@@ -1,9 +1,9 @@
 {
-  "label": "Actors (Starter Set)",
+  "label": "Actores (Caja de inicio)",
   "folders": {
-    "Bestiary": "Bestiary",
-    "Patron": "Patron",
-    "Players": "Players"
+    "Bestiary": "Bestiario",
+    "Patron": "Patrón",
+    "Players": "Personajes jugadores"
   },
   "entries": {
     "Idolon": {
@@ -11,52 +11,52 @@
       "tokenName": "Idolon",
       "items": {
         "Pistols": {
-          "name": "Pistols"
+          "name": "Pistola"
         },
         "Hide": {
-          "name": "Hide"
+          "name": "Esconderse"
         },
         "Ever Vigilant": {
-          "name": "Ever Vigilant"
+          "name": "Siempre alerta"
         },
         "Secret Identity": {
-          "name": "Secret Identity"
+          "name": "Identidad secreta"
         },
         "Skulker": {
-          "name": "Skulker"
+          "name": "Merodeador"
         },
         "Chrono": {
-          "name": "Chrono"
+          "name": "Cronómetro"
         },
         "Comm Leech": {
-          "name": "Comm Leech"
+          "name": "Receptor de señales"
         },
         "Disguise Kit": {
-          "name": "Disguise Kit"
+          "name": "Material de disfraz"
         },
         "Photo-Visors/Contacts": {
-          "name": "Photo-Visors/Contacts"
+          "name": "Fotolentes"
         },
         "Vox-Caster": {
-          "name": "Vox-Caster"
+          "name": "Vocotransmisor"
         },
         "Sniper Rifle": {
-          "name": "Sniper Rifle"
+          "name": "Rifle de francotirador"
         },
         "Autopistol (Silenced)": {
-          "name": "Autopistol (Silenced)"
+          "name": "Pistola automática (con silenciador)"
         },
         "Armoured Bodyglove": {
-          "name": "Armoured Bodyglove"
+          "name": "Monotraje blindado"
         },
         "Knife": {
-          "name": "Knife"
+          "name": "Cuchillo"
         },
         "Sniper Rifle Ammo": {
-          "name": "Sniper Rifle Ammo"
+          "name": "Munición de rifle de francotirador"
         },
         "Autopistol (Silenced) Ammo": {
-          "name": "Autopistol (Silenced) Ammo"
+          "name": "Munición de pistola automática (con silenciador)"
         }
       }
     },
@@ -65,88 +65,88 @@
       "tokenName": "Wilkus",
       "items": {
         "Sight": {
-          "name": "Sight"
+          "name": "Vista"
         },
         "People": {
-          "name": "People"
+          "name": "Personas"
         },
         "Inquiry": {
-          "name": "Inquiry"
+          "name": "Indagación"
         },
         "Air of Authority": {
-          "name": "Air of Authority"
+          "name": "Aura de autoridad"
         },
         "Data Delver": {
-          "name": "Data Delver"
+          "name": "Analista de datos"
         },
         "Dealmaker": {
-          "name": "Dealmaker"
+          "name": "Negociador"
         },
         "Overseer": {
-          "name": "Overseer"
+          "name": "Supervisor"
         },
         "Ugly Augmetic Eye": {
-          "name": "Ugly Augmetic Eye"
+          "name": "Ojo augmético feo"
         },
         "Dataslate": {
-          "name": "Dataslate"
+          "name": "Placa de datos"
         },
         "Pict Recorder": {
-          "name": "Pict Recorder"
+          "name": "Grabaimágenes"
         },
         "Filtration Plugs": {
-          "name": "Filtration Plugs"
+          "name": "Filtros nasales"
         },
         "Micro-Bead/Vox Bead": {
-          "name": "Micro-Bead/Vox Bead"
+          "name": "Cuenta voco"
         },
         "Writing Kit": {
-          "name": "Writing Kit"
+          "name": "Material de escritura"
         },
         "Laspistol": {
-          "name": "Laspistol"
+          "name": "Pistola láser"
         },
         "Laspistol Ammo": {
-          "name": "Laspistol Ammo"
+          "name": "Batería de pistola láser"
         },
         "Knife": {
-          "name": "Knife"
+          "name": "Cuchillo"
         },
         "Robes (worn)": {
-          "name": "Robes (worn)"
+          "name": "Ropa (puesta)"
         }
       }
     },
     "Accursed Torment": {
-      "name": "Accursed Torment",
-      "tokenName": "Accursed Torment",
+      "name": "Tormento Maldito",
+      "tokenName": "Tormento Maldito",
       "items": {
         "Psyniscience": {
-          "name": "Psyniscience"
+          "name": "Psinisciencia"
         },
         "*Emergent Daemon": {
-          "name": "*Emergent Daemon"
+          "name": "*Daemon emergente"
         },
         "Fearsome": {
-          "name": "Fearsome"
+          "name": "Temible"
         },
         "Source of Corruption": {
-          "name": "Source of Corruption"
+          "name": "Fuente de corrupción"
         },
         "Unnatural Regeneration": {
-          "name": "Unnatural Regeneration"
+          "name": "Regeneración antinatural"
         },
         "Hideous Mutations (Razor Claw)": {
-          "name": "Hideous Mutations (Razor Claw)"
+          "name": "Mutaciones horrendas (Garra afilada)"
         },
         "Hideous Mutations (Toxic Haemorrhage)": {
-          "name": "Hideous Mutations (Toxic Haemorrhage)"
+          "name": "Mutaciones horrendas (Hemorragia tóxica)"
         },
         "Hideous Mutations (Wretched Maw)": {
-          "name": "Hideous Mutations (Wretched Maw)"
+          "name": "Mutaciones horrendas (Fauces abominables)"
         },
         "Hideous Mutations": {
-          "name": "Hideous Mutations"
+          "name": "Mutaciones horrendas"
         }
       }
     },
@@ -155,148 +155,148 @@
       "tokenName": "Hastil",
       "items": {
         "Psyniscience": {
-          "name": "Psyniscience"
+          "name": "Psinisciencia"
         },
         "Psychic": {
-          "name": "Psychic"
+          "name": "Psíquica"
         },
         "Interrogation": {
-          "name": "Interrogation"
+          "name": "Interrogatorio"
         },
         "Deception": {
-          "name": "Deception"
+          "name": "Engaño"
         },
         "Spiritual Leader": {
-          "name": "Spiritual Leader"
+          "name": "Líder espiritual"
         },
         "Broodmind Psyker": {
-          "name": "Broodmind Psyker"
+          "name": "Psíquica de la Mente progenie"
         },
         "Warp Threshold": {
-          "name": "Warp Threshold"
+          "name": "Umbral de Disformidad"
         },
         "Autopistol": {
-          "name": "Autopistol"
+          "name": "Pistola automática"
         },
         "10d10 solars": {
-          "name": "10d10 solars"
+          "name": "10d10 solares"
         },
         "Smite": {
-          "name": "Smite"
+          "name": "Castigo"
         },
         "Mind Control": {
-          "name": "Mind Control"
+          "name": "Control mental"
         },
         "Magus Blodagger": {
-          "name": "Magus Blodagger"
+          "name": "Biodaga de Magus"
         },
         "Magus Stave": {
-          "name": "Magus Stave"
+          "name": "Bastón de Magus"
         }
       }
     },
     "Scribus Magda Jorrgensen": {
-      "name": "Scribus Magda Jorrgensen",
+      "name": "Escriba Magda Jorrgensen",
       "tokenName": "Magda",
       "items": {
         "On the Take": {
-          "name": "On the Take"
+          "name": "Sobornable"
         },
         "Data Delver": {
-          "name": "Data Delver"
+          "name": "Analista de datos"
         },
         "Brass Knuckles": {
-          "name": "Brass Knuckles"
+          "name": "Puño americano"
         },
         "several Scrolls and  Quills": {
-          "name": "several Scrolls and  Quills"
+          "name": "Varios pergaminos y plumas"
         },
         "Seal of Office": {
-          "name": "Seal of Office"
+          "name": "Sello oficial"
         },
         "Chrono": {
-          "name": "Chrono"
+          "name": "Cronómetro"
         },
         "100 solars": {
-          "name": "100 solars"
+          "name": "100 solares"
         },
         "Administratum robes": {
-          "name": "Administratum robes"
+          "name": "Túnica del Administratum"
         }
       }
     },
     "The Armourer": {
-      "name": "The Armourer",
-      "tokenName": "The Armourer",
+      "name": "El Armero",
+      "tokenName": "El Armero",
       "items": {
         "Augmetic Heart": {
-          "name": "Augmetic Heart"
+          "name": "Corazón augmético"
         },
         "Pay with Sanity": {
-          "name": "Pay with Sanity"
+          "name": "Pagar con la cordura"
         },
         "Utility Mechadendrite": {
-          "name": "Utility Mechadendrite"
+          "name": "Mecadendrita de utilidad"
         },
         "Plasma Pistol": {
-          "name": "Plasma Pistol"
+          "name": "Pistola de plasma"
         },
         "Refractor Field": {
-          "name": "Refractor Field"
+          "name": "Campo refractor"
         },
         "50 solars": {
-          "name": "50 solars"
+          "name": "50 solares"
         },
         "Improvised (Two-handed)": {
-          "name": "Improvised (Two-handed)"
+          "name": "Improvisada (a dos manos)"
         },
         "Tattered Hooded Robes": {
-          "name": "Tattered Hooded Robes"
+          "name": "Túnica con capucha andrajosa"
         },
         "Auspex": {
           "name": "Auspex"
         },
         "Dataslate with heretical schematics": {
-          "name": "Dataslate with heretical schematics"
+          "name": "Placa de datos con esquemas heréticos"
         },
         "Combi-Tool": {
-          "name": "Combi-Tool"
+          "name": "Multiherramienta"
         }
       }
     },
     "Scribe Master Lou": {
-      "name": "Scribe Master Lou",
-      "tokenName": "Master Lou",
+      "name": "Directora de escribas Lou",
+      "tokenName": "Directora Lou",
       "items": {
         "Bureaucratic Boldness": {
-          "name": "Bureaucratic Boldness"
+          "name": "Audacia burocrática"
         },
         "Data Delver": {
-          "name": "Data Delver"
+          "name": "Analista de datos"
         },
         "Preserve the Records": {
-          "name": "Preserve the Records"
+          "name": "Preservar los registros"
         },
         "Plasma Pistol": {
-          "name": "Plasma Pistol"
+          "name": "Pistola de plasma"
         },
         "Electro-Flail": {
-          "name": "Electro-Flail"
+          "name": "Electromayal"
         },
         "Seal of Office": {
-          "name": "Seal of Office"
+          "name": "Sello oficial"
         },
         "Chrono": {
-          "name": "Chrono"
+          "name": "Cronómetro"
         },
         "500 solars": {
-          "name": "500 solars"
+          "name": "500 solares"
         },
         "Administratum robes": {
-          "name": "Administratum robes"
+          "name": "Túnica del Administratum"
         },
         "Dataslate": {
-          "name": "Dataslate"
+          "name": "Placa de datos"
         }
       }
     },
@@ -305,22 +305,22 @@
       "tokenName": "Mordecai",
       "items": {
         "Genestealer Mutation": {
-          "name": "Genestealer Mutation"
+          "name": "Mutación Genestealer"
         },
         "Auto Pistol": {
-          "name": "Auto Pistol"
+          "name": "Pistola automática"
         },
         "5d10 solars": {
-          "name": "5d10 solars"
+          "name": "5d10 solares"
         },
         "Knife": {
-          "name": "Knife"
+          "name": "Cuchillo"
         },
         "Autopistol": {
-          "name": "Autopistol"
+          "name": "Pistola automática"
         },
         "Cutting Torch": {
-          "name": "Cutting Torch"
+          "name": "Soplete de corte"
         }
       }
     },
@@ -329,124 +329,124 @@
       "tokenName": "Skir",
       "items": {
         "Climbing": {
-          "name": "Climbing"
+          "name": "Escalar"
         },
         "Brawling": {
-          "name": "Brawling"
+          "name": "Pelea"
         },
         "Intimidation": {
-          "name": "Intimidation"
+          "name": "Intimidación"
         },
         "Pistols": {
-          "name": "Pistols"
+          "name": "Pistola"
         },
         "Genestealer Mutation": {
-          "name": "Genestealer Mutation"
+          "name": "Mutación Genestealer"
         },
         "Helping Hand": {
-          "name": "Helping Hand"
+          "name": "Mano auxiliar"
         },
         "Autopistol": {
-          "name": "Autopistol"
+          "name": "Pistola automática"
         },
         "5d10 solars": {
-          "name": "5d10 solars"
+          "name": "5d10 solares"
         },
         "Hide": {
-          "name": "Hide"
+          "name": "Esconderse"
         },
         "Claws": {
-          "name": "Claws"
+          "name": "Garras"
         },
         "Cult Bonesword": {
-          "name": "Cult Bonesword"
+          "name": "Espadahueso de la secta"
         },
         "Heavy Saw": {
-          "name": "Heavy Saw"
+          "name": "Sierra pesada"
         }
       }
     },
     "Cultist": {
-      "name": "Cultist",
-      "tokenName": "Cultist",
+      "name": "Sectario",
+      "tokenName": "Sectario",
       "items": {
         "Forbidden (Various)": {
-          "name": "Forbidden (Various)"
+          "name": "Prohibido (varios)"
         },
         "Deception": {
-          "name": "Deception"
+          "name": "Engaño"
         },
         "Sanity is for the Weak": {
-          "name": "Sanity is for the Weak"
+          "name": "La cordura es para los débiles"
         },
         "Autogun": {
-          "name": "Autogun"
+          "name": "Rifle automático"
         },
         "Autopistol": {
-          "name": "Autopistol"
+          "name": "Pistola automática"
         },
         "Sword": {
-          "name": "Sword"
+          "name": "Espada"
         },
         "Knife": {
-          "name": "Knife"
+          "name": "Cuchillo"
         },
         "20 Solars": {
-          "name": "20 Solars"
+          "name": "20 solares"
         }
       }
     },
     "Sister Helza Scorn": {
-      "name": "Sister Helza Scorn",
+      "name": "Hermana Helza Scorn",
       "tokenName": "Helza",
       "items": {
         "Theology": {
-          "name": "Theology"
+          "name": "Teología"
         },
         "One-handed": {
-          "name": "One-handed"
+          "name": "A una mano"
         },
         "Faithful (imperial Cult)": {
-          "name": "Faithful (imperial Cult)"
+          "name": "Creyente (Culto Imperial)"
         },
         "Frenzy": {
-          "name": "Frenzy"
+          "name": "Furia"
         },
         "Icon Bearer": {
-          "name": "Icon Bearer"
+          "name": "Portador del icono"
         },
         "Holy Icon": {
-          "name": "Holy Icon"
+          "name": "Icono sagrado"
         },
         "Laud Hailer": {
-          "name": "Laud Hailer"
+          "name": "Megáfono de las alabanzas"
         },
         "Micro-Bead/Vox Bead": {
-          "name": "Micro-Bead/Vox Bead"
+          "name": "Cuenta voco"
         },
         "Writing Kit": {
-          "name": "Writing Kit"
+          "name": "Material de escritura"
         },
         "Hand Flamer": {
-          "name": "Hand Flamer"
+          "name": "Lanzallamas de mano"
         },
         "Hand Flamer Ammo": {
-          "name": "Hand Flamer Ammo"
+          "name": "Munición de lanzallamas de mano"
         },
         "Chainsword": {
-          "name": "Chainsword"
+          "name": "Espada sierra"
         },
         "Knife": {
-          "name": "Knife"
+          "name": "Cuchillo"
         },
         "Robes": {
-          "name": "Robes"
+          "name": "Ropa"
         },
         "Breastplate": {
-          "name": "Breastplate"
+          "name": "Coraza"
         },
         "Robes (In backpack)": {
-          "name": "Robes (In backpack)"
+          "name": "Ropa (en la mochila)"
         }
       }
     },
@@ -455,94 +455,94 @@
       "tokenName": "Kalli",
       "items": {
         "One-handed": {
-          "name": "One-handed"
+          "name": "A una mano"
         },
         "Long Guns": {
-          "name": "Long Guns"
+          "name": "Armas largas"
         },
         "Deadeye": {
-          "name": "Deadeye"
+          "name": "Certero"
         },
         "Drilled": {
-          "name": "Drilled"
+          "name": "Entrenado"
         },
         "Tactical Movement": {
-          "name": "Tactical Movement"
+          "name": "Movimiento táctico"
         },
         "Backpack/Slings": {
-          "name": "Backpack/Slings"
+          "name": "Mochila/Correas"
         },
         "Laspistol": {
-          "name": "Laspistol"
+          "name": "Pistola láser"
         },
         "Lasgun": {
-          "name": "Lasgun"
+          "name": "Rifle láser"
         },
         "Sword": {
-          "name": "Sword"
+          "name": "Espada"
         },
         "Astra Militarum Flak Armour": {
-          "name": "Astra Militarum Flak Armour"
+          "name": "Blindaje flak del Astra Militarum"
         },
         "Frag Grenade": {
-          "name": "Frag Grenade"
+          "name": "Granada frag"
         },
         "Survival Gear": {
-          "name": "Survival Gear"
+          "name": "Equipo de supervivencia"
         },
         "Micro-Bead/Vox Bead": {
-          "name": "Micro-Bead/Vox Bead"
+          "name": "Cuenta voco"
         },
         "Lasgun Ammo": {
-          "name": "Lasgun Ammo"
+          "name": "Batería de rifle láser"
         },
         "Laspistol Ammo": {
-          "name": "Laspistol Ammo"
+          "name": "Batería de pistola láser"
         }
       }
     },
     "Macharian Vigilite": {
-      "name": "Macharian Vigilite",
+      "name": "Vigilite machariano",
       "tokenName": "Vigilite",
       "items": {
         "One-handed": {
-          "name": "One-handed"
+          "name": "A una mano"
         },
         "Interrogation": {
-          "name": "Interrogation"
+          "name": "Interrogatorio"
         },
         "Intimidation": {
-          "name": "Intimidation"
+          "name": "Intimidación"
         },
         "Call for Backup": {
-          "name": "Call for Backup"
+          "name": "Pedir refuerzos"
         },
         "Incarceratus": {
           "name": "Incarceratus"
         },
         "Shock Maul": {
-          "name": "Shock Maul"
+          "name": "Porra de choque"
         },
         "Stub Revolver": {
-          "name": "Stub Revolver"
+          "name": "Revólver de balas"
         },
         "Web Pistol": {
-          "name": "Web Pistol"
+          "name": "Pistola de red"
         },
         "50 solars": {
-          "name": "50 solars"
+          "name": "50 solares"
         },
         "Vox Bead": {
-          "name": "Vox Bead"
+          "name": "Cuenta voco"
         },
         "Manacles": {
-          "name": "Manacles"
+          "name": "Grilletes"
         },
         "Dataslate": {
-          "name": "Dataslate"
+          "name": "Placa de datos"
         },
         "Enforcer Carapace": {
-          "name": "Enforcer Carapace"
+          "name": "Caparazón de ejecutor"
         }
       }
     },
@@ -551,145 +551,145 @@
       "tokenName": "Halikarn",
       "items": {
         "Limitless Authority": {
-          "name": "Limitless Authority"
+          "name": "Autoridad ilimitada"
         },
         "Fearsome Reputation": {
-          "name": "Fearsome Reputation"
+          "name": "Reputación temible"
         },
         "Sanctum Obscurus": {
           "name": "Sanctum Obscurus"
         },
         "Abrupt": {
-          "name": "Abrupt"
+          "name": "Abrupto"
         },
         "Demands Discretion": {
-          "name": "Demands Discretion"
+          "name": "Pide discreción"
         },
         "Paranoid": {
-          "name": "Paranoid"
+          "name": "Paranoide"
         }
       }
     },
     "Imperial Citizen": {
-      "name": "Imperial Citizen",
-      "tokenName": "Citizen",
+      "name": "Ciudadano imperial",
+      "tokenName": "Ciudadano",
       "items": {
         "Unarmed": {
-          "name": "Unarmed"
+          "name": "Desarmado"
         },
         "Holy Icon": {
-          "name": "Holy Icon"
+          "name": "Icono sagrado"
         },
         "1d10 solars": {
-          "name": "1d10 solars"
+          "name": "1d10 solares"
         },
         "Ragged clothing": {
-          "name": "Ragged clothing"
+          "name": "Ropa harapienta"
         }
       }
     },
     "Artisan Hailon Epsilon Vorn": {
-      "name": "Artisan Hailon Epsilon Vorn",
+      "name": "Artesano Hailon Epsilon Vorn",
       "tokenName": "Hailon",
       "items": {
         "Biomechanical Interface": {
-          "name": "Biomechanical Interface"
+          "name": "Interfaz biomecánica"
         },
         "Utility Mechadendrite": {
-          "name": "Utility Mechadendrite"
+          "name": "Mecadendrita de utilidad"
         },
         "Laspistol": {
-          "name": "Laspistol"
+          "name": "Pistola láser"
         },
         "100 solars": {
-          "name": "100 solars"
+          "name": "100 solares"
         },
         "Combi-Tool": {
-          "name": "Combi-Tool"
+          "name": "Multiherramienta"
         },
         "Auspex": {
           "name": "Auspex"
         },
         "Adeptus Mechanicus Robes": {
-          "name": "Adeptus Mechanicus Robes"
+          "name": "Túnica del Adeptus Mechanicus"
         },
         "Improvised (Two-handed)": {
-          "name": "Improvised (Two-handed)"
+          "name": "Improvisada (a dos manos)"
         }
       }
     },
     "Arch-deacon Artosy": {
-      "name": "Arch-deacon Artosy",
+      "name": "Archidiácono Artosy",
       "tokenName": "Artosy",
       "items": {
         "Human": {
-          "name": "Human"
+          "name": "Humanos"
         },
         "High Gothic": {
-          "name": "High Gothic"
+          "name": "Gótico clásico"
         },
         "True Faith": {
-          "name": "True Faith"
+          "name": "Fe verdadera"
         },
         "Sacred Chant": {
-          "name": "Sacred Chant"
+          "name": "Cántico sagrado"
         },
         "Bolt Pistol": {
-          "name": "Bolt Pistol"
+          "name": "Pistola bólter"
         },
         "Power Maul": {
-          "name": "Power Maul"
+          "name": "Maza de energía"
         },
         "Carapace Chestplate": {
-          "name": "Carapace Chestplate"
+          "name": "Peto de caparazón"
         },
         "Holy Icon": {
-          "name": "Holy Icon"
+          "name": "Icono sagrado"
         },
         "Reliquary": {
-          "name": "Reliquary"
+          "name": "Relicario"
         },
         "500 solars": {
-          "name": "500 solars"
+          "name": "500 solares"
         },
         "Laud Hailer": {
-          "name": "Laud Hailer"
+          "name": "Megáfono de las alabanzas"
         },
         "People": {
-          "name": "People"
+          "name": "Personas"
         }
       }
     },
     "Ganger": {
-      "name": "Ganger",
-      "tokenName": "Ganger",
+      "name": "Pandillero",
+      "tokenName": "Pandillero",
       "items": {
         "Ambusher": {
-          "name": "Ambusher"
+          "name": "Emboscador"
         },
         "Home Turf": {
-          "name": "Home Turf"
+          "name": "En su territorio"
         },
         "Autogun": {
-          "name": "Autogun"
+          "name": "Rifle automático"
         },
         "Stub Pistol": {
-          "name": "Stub Pistol"
+          "name": "Pistola de balas"
         },
         "Knife": {
-          "name": "Knife"
+          "name": "Cuchillo"
         },
         "Heavy Leathers": {
-          "name": "Heavy Leathers"
+          "name": "Cueros pesados"
         },
         "Gang Colours": {
-          "name": "Gang Colours"
+          "name": "Colores de la banda"
         },
         "Filtration Plugs": {
-          "name": "Filtration Plugs"
+          "name": "Filtros nasales"
         },
         "1d10 solars": {
-          "name": "1d10 solars"
+          "name": "1d10 solares"
         }
       }
     },
@@ -698,157 +698,157 @@
       "tokenName": "Calibus",
       "items": {
         "Sight": {
-          "name": "Sight"
+          "name": "Vista"
         },
         "Human": {
-          "name": "Human"
+          "name": "Humanos"
         },
         "Engineering": {
-          "name": "Engineering"
+          "name": "Ingeniería"
         },
         "Chirurgeon": {
-          "name": "Chirurgeon"
+          "name": "Cirujano"
         },
         "Attentive Assistant": {
-          "name": "Attentive Assistant"
+          "name": "Ayudante atento"
         },
         "Laspistol": {
-          "name": "Laspistol"
+          "name": "Pistola láser"
         },
         "Knife": {
-          "name": "Knife"
+          "name": "Cuchillo"
         },
         "Robes": {
-          "name": "Robes"
+          "name": "Ropa"
         },
         "Augmetic Respiratory System": {
-          "name": "Augmetic Respiratory System"
+          "name": "Sistema respiratorio augmético"
         },
         "Augmetic Eye": {
-          "name": "Augmetic Eye"
+          "name": "Ojo augmético"
         },
         "Chirurgeon's Kit (5 uses)": {
-          "name": "Chirurgeon's Kit (5 uses)"
+          "name": "Material de cirujano (5 usos)"
         },
         "Vox-Caster": {
-          "name": "Vox-Caster"
+          "name": "Vocotransmisor"
         },
         "Laspistol Ammo": {
-          "name": "Laspistol Ammo"
+          "name": "Batería de pistola láser"
         }
       }
     },
     "Jaspar Castyx": {
       "name": "Jaspar Castyx",
-      "tokenName": "Governor Castyx",
+      "tokenName": "Gobernador Castyx",
       "items": {
         "Fulfil the Tithe": {
-          "name": "Fulfil the Tithe"
+          "name": "Cumplir el diezmo"
         },
         "Authority of Voll": {
-          "name": "Authority of Voll"
+          "name": "Autoridad de Voll"
         },
         "Servants!": {
-          "name": "Servants!"
+          "name": "¡Sirvientes!"
         },
         "Bolt Pistol": {
-          "name": "Bolt Pistol"
+          "name": "Pistola bólter"
         },
         "Power Sword": {
-          "name": "Power Sword"
+          "name": "Espada de energía"
         },
         "Chrono": {
-          "name": "Chrono"
+          "name": "Cronómetro"
         },
         "1000 solars": {
-          "name": "1000 solars"
+          "name": "1000 solares"
         },
         "Refractor Field": {
-          "name": "Refractor Field"
+          "name": "Campo refractor"
         },
         "Dataslate": {
-          "name": "Dataslate"
+          "name": "Placa de datos"
         },
         "Carapace Chestplate": {
-          "name": "Carapace Chestplate"
+          "name": "Peto de caparazón"
         },
         "Formal Uniform": {
-          "name": "Formal Uniform"
+          "name": "Uniforme de gala"
         },
         "Bolt Pistol Ammo": {
-          "name": "Bolt Pistol Ammo"
+          "name": "Munición de pistola bólter"
         }
       }
     },
     "Leo 'wink' Rantz": {
-      "name": "Leo 'wink' Rantz",
+      "name": "Leo ‘Guiños’ Rantz",
       "tokenName": "Leo",
       "items": {
         "Familiar Terrain": {
-          "name": "Familiar Terrain"
+          "name": "Terreno conocido"
         },
         "Rokarth Native": {
-          "name": "Rokarth Native"
+          "name": "Nativo de Rokarth"
         },
         "Stolen Augmetic": {
-          "name": "Stolen Augmetic"
+          "name": "Augmético robado"
         },
         "Autopistol": {
-          "name": "Autopistol"
+          "name": "Pistola automática"
         },
         "Brass Knuckles": {
-          "name": "Brass Knuckles"
+          "name": "Puño americano"
         },
         "Filtration Plugs": {
-          "name": "Filtration Plugs"
+          "name": "Filtros nasales"
         },
         "5 solars": {
-          "name": "5 solars"
+          "name": "5 solares"
         },
         "Hive Rokarth": {
-          "name": "Hive Rokarth"
+          "name": "Colmena Rokarth"
         },
         "Vox Bead": {
-          "name": "Vox Bead"
+          "name": "Cuenta voco"
         },
         "Light Leathers": {
-          "name": "Light Leathers"
+          "name": "Cueros ligeros"
         }
       }
     },
     "Hex-sigma Numenon": {
-      "name": "Hex-sigma Numenon",
+      "name": "Hex-Sigma Numenon",
       "tokenName": "Hex-sigma",
       "items": {
         "One-handed": {
-          "name": "One-handed"
+          "name": "A una mano"
         },
         "Biomechanical Interface": {
-          "name": "Biomechanical Interface"
+          "name": "Interfaz biomecánica"
         },
         "Mostly Augmetic": {
-          "name": "Mostly Augmetic"
+          "name": "Casi todo augmético"
         },
         "Optical Mechadendrite": {
-          "name": "Optical Mechadendrite"
+          "name": "Mecadendrita óptica"
         },
         "Utility Mechadendrite": {
-          "name": "Utility Mechadendrite"
+          "name": "Mecadendrita de utilidad"
         },
         "Inferno Pistol": {
-          "name": "Inferno Pistol"
+          "name": "Pistola inferno"
         },
         "400 solars": {
-          "name": "400 solars"
+          "name": "400 solares"
         },
         "Auspex": {
           "name": "Auspex"
         },
         "Combi-Tool": {
-          "name": "Combi-Tool"
+          "name": "Multiherramienta"
         },
         "Adeptus Mechanicus Robes": {
-          "name": "Adeptus Mechanicus Robes"
+          "name": "Túnica del Adeptus Mechanicus"
         }
       }
     },
@@ -857,142 +857,142 @@
       "tokenName": "Reeta",
       "items": {
         "Psyniscience": {
-          "name": "Psyniscience"
+          "name": "Psinisciencia"
         },
         "Telekinesis": {
-          "name": "Telekinesis"
+          "name": "Telecinesis"
         },
         "Condemn The Witch": {
-          "name": "Condemn The Witch"
+          "name": "Condenar la brujería"
         },
         "Fated": {
-          "name": "Fated"
+          "name": "Predestinado"
         },
         "Jinx": {
-          "name": "Jinx"
+          "name": "Gafe"
         },
         "Twist Fate": {
-          "name": "Twist Fate"
+          "name": "Retorcer el destino"
         },
         "Psyker": {
-          "name": "Psyker"
+          "name": "Psíquico"
         },
         "Smite": {
-          "name": "Smite"
+          "name": "Castigo"
         },
         "Sanctioned Psyker": {
-          "name": "Sanctioned Psyker"
+          "name": "Psíquico autorizado"
         },
         "Psy Focus": {
-          "name": "Psy Focus"
+          "name": "Foco psíquico"
         },
         "Emperor's Tarot": {
-          "name": "Emperor's Tarot"
+          "name": "Tarot del Emperador"
         },
         "Micro-Bead/Vox Bead": {
-          "name": "Micro-Bead/Vox Bead"
+          "name": "Cuenta voco"
         },
         "Laspistol": {
-          "name": "Laspistol"
+          "name": "Pistola láser"
         },
         "Laspistol Ammo": {
-          "name": "Laspistol Ammo"
+          "name": "Batería de pistola láser"
         },
         "Mono-Knife": {
-          "name": "Mono-Knife"
+          "name": "Cuchillo con monofilo"
         },
         "Robes (worn)": {
-          "name": "Robes (worn)"
+          "name": "Ropa (puesta)"
         }
       }
     },
     "Gang Lieutenant Blister": {
-      "name": "Gang Lieutenant Blister",
-      "tokenName": "Blister",
+      "name": "Lugarteniente de banda Ampolla",
+      "tokenName": "Ampolla",
       "items": {
         "Ambusher": {
-          "name": "Ambusher"
+          "name": "Emboscador"
         },
         "Cowardly Lieutenant": {
-          "name": "Cowardly Lieutenant"
+          "name": "Lugarteniente cobarde"
         },
         "Repurposed Augmetics": {
-          "name": "Repurposed Augmetics"
+          "name": "Augméticos reutilizados"
         },
         "Unstable Hand Cannon": {
-          "name": "Unstable Hand Cannon"
+          "name": "Cañón de mano inestable"
         },
         "Webber": {
-          "name": "Webber"
+          "name": "Lanzarredes"
         },
         "Augmetic Warp Claw": {
-          "name": "Augmetic Warp Claw"
+          "name": "Garra disforme augmética"
         },
         "Heavy Leathers": {
-          "name": "Heavy Leathers"
+          "name": "Cueros pesados"
         },
         "Filtration Plugs": {
-          "name": "Filtration Plugs"
+          "name": "Filtros nasales"
         },
         "Gang  Colours": {
-          "name": "Gang  Colours"
+          "name": "Colores de la banda"
         },
         "150 solars": {
-          "name": "150 solars"
+          "name": "150 solares"
         },
         "Fear": {
-          "name": "Fear"
+          "name": "Miedo"
         }
       }
     },
     "Accursed Torment Psyker": {
-      "name": "Accursed Torment Psyker",
-      "tokenName": "Accursed Psyker",
+      "name": "Tormento Maldito (Psíquico)",
+      "tokenName": "Psíquico Maldito",
       "items": {
         "Psyniscience": {
-          "name": "Psyniscience"
+          "name": "Psinisciencia"
         },
         "Psychic": {
-          "name": "Psychic"
+          "name": "Psíquica"
         },
         "Forbidden (Various)": {
-          "name": "Forbidden (Various)"
+          "name": "Prohibido (varios)"
         },
         "Disgustingly Resilient": {
-          "name": "Disgustingly Resilient"
+          "name": "Repugnantemente resistente"
         },
         "Fearsome": {
-          "name": "Fearsome"
+          "name": "Temible"
         },
         "Malefic Psyker": {
-          "name": "Malefic Psyker"
+          "name": "Psíquico maléfico"
         },
         "Call Vermin": {
-          "name": "Call Vermin"
+          "name": "Llamar a las alimañas"
         },
         "Jinx": {
-          "name": "Jinx"
+          "name": "Gafe"
         },
         "Smite": {
-          "name": "Smite"
+          "name": "Castigo"
         },
         "Twist Fate": {
-          "name": "Twist Fate"
+          "name": "Retorcer el destino"
         },
         "Compel": {
-          "name": "Compel"
+          "name": "Obligar"
         },
         "Dominate": {
-          "name": "Dominate"
+          "name": "Dominar"
         },
         "Mutated Flesh": {
-          "name": "Mutated Flesh"
+          "name": "Carne mutada"
         },
         "Warp Threshold": {
-          "name": "Warp Threshold"
+          "name": "Umbral de Disformidad"
         },
         "Hideous Mutations": {
-          "name": "Hideous Mutations"
+          "name": "Mutaciones horrendas"
         }
       }
     }
